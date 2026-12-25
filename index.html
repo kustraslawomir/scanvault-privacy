@@ -3,34 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ScanVault Privacy Policy</title>
+<title>Scan My Papers Privacy Policy</title>
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;color:#1b1b1b}h1,h2{line-height:1.25}</style>
 </head>
 <body>
-<h1>ScanVault Privacy Policy</h1>
-<p>Last updated: 6 December 2026. Applies to the Android app ScanVault (<code>skustra.scanvault</code>).</p>
+<h1>Scan My Papers Privacy Policy</h1>
+<p>Last updated: 25 December 2026. Applies to the Android app Scan My Papers, shown on the phone as My Papers and earlier called ScanVault (<code>skustra.scanvault</code>).</p>
 
 <h2>What stays on your phone</h2>
-<p>ScanVault scans documents, turns them into PDF files and stores them on your phone in Documents/ScanVault. The pages, the PDFs, their names and the document list never leave your phone unless you tap Share or Save yourself. The app has no account, no sign-in, no ads and no analytics of its own, and its own code makes no network request.</p>
+<p>Scan My Papers scans documents, turns them into PDF files and stores them on your phone in Documents/ScanVault. Text in the pages is recognised on the phone. The pages, the PDFs, their names and the document list leave your phone only when you tap Share or Save, or when you turn on the Google Drive backup described below. The app needs no account, has no ads and no analytics of its own.</p>
+
+<h2>Google Drive backup (optional, off until you turn it on)</h2>
+<ul>
+<li>To use it you sign in with Google and allow the app to see, edit, create and delete only the Drive files it uses itself (<code>drive.file</code>). The app does not get access to the rest of your Drive.</li>
+<li>Your PDFs, with their file names, category folders, document dates and a technical key that matches each file with its document, are sent over HTTPS to the ScanVault folder in your own Google Drive. Restore downloads them from there.</li>
+<li>When you delete a backed up document in the app, its Drive copy is moved to the Drive trash.</li>
+<li>The app stores the email address and name of the chosen Google account on your phone, to show which account is used. The developer has no server and receives neither your documents nor your account details.</li>
+<li>When you turn the backup off, uploads stop and the app asks Google to remove its access. If that does not work, you can remove the access in your Google Account. Files already in your Drive stay there until you delete them.</li>
+</ul>
+<p>Google handles the files in your Drive under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
 
 <h2>Data collected by libraries in the app</h2>
 <ul>
-<li><strong>Google ML Kit Document Scanner</strong> (runs in Google Play services): Google collects diagnostic and usage data such as device model, operating system version, app package name and version, per-installation identifiers, performance metrics and error codes. It is sent over HTTPS. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>. The scanned pages themselves are processed on the device.</li>
+<li><strong>Google ML Kit Text Recognition</strong>: Google collects diagnostic and usage data such as device model, operating system version, app package name and version, per-installation identifiers, performance metrics and error codes. It is sent over HTTPS. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>. The scanned pages themselves are processed on the device.</li>
 <li><strong>Firebase Crashlytics</strong> (release builds only): when the app crashes, a crash report is sent to Google containing the stack trace, device model, operating system version, app version and an installation identifier. It holds no document content. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
 </ul>
-<p>This data is used only to find and fix crashes and to keep the scanner working. It is not sold and not used for advertising. The developer receives crash reports only through the Firebase console.</p>
+<p>This data is used only to find and fix crashes and to keep text recognition working. It is not sold and not used for advertising. The developer receives crash reports only through the Firebase console.</p>
 
 <h2>Sharing</h2>
 <p>When you tap Share or Save, the PDF goes to the app or location you choose in the Android share sheet or file picker. After that, that app's own privacy policy applies.</p>
 
 <h2>Your choices and deletion</h2>
-<p>Delete a document in the app, or uninstall the app, to remove everything ScanVault stores on your phone. The developer holds no copy of your documents and no account data, so there is nothing to delete on a server. Crash reports carry no account and are removed by Firebase after its standard retention period.</p>
+<p>Delete a document in the app to remove it from your phone. Uninstalling the app removes its document list and settings, but the PDFs in Documents/ScanVault stay on your phone; delete them there with a file manager. Copies in Google Drive are deleted in your Drive. The developer holds no copy of your documents and no account data, so there is nothing to delete on a server. Crash reports carry no account and are removed by Firebase after its standard retention period.</p>
 
 <h2>Children</h2>
-<p>ScanVault is not directed at children.</p>
+<p>Scan My Papers is not directed at children.</p>
 
 <h2>Changes</h2>
-<p>If a feature changes what is collected, for example an optional backup to your own Google Drive, this page is updated before that version is released.</p>
+<p>If a feature changes what is collected or where it is sent, this page is updated before that version is released.</p>
 
 <h2>Contact</h2>
 <p>Questions or requests: open an issue at <a href="https://github.com/kustraslawomir/scanvault-privacy/issues">github.com/kustraslawomir/scanvault-privacy/issues</a>.</p>
